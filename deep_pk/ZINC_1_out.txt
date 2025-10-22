@@ -1,0 +1,19 @@
+results []
+DEBUG: Processing molecule 0
+DEBUG: Found key: [Toxicity/AMES Mutagenesis] Probability
+DEBUG: Found key: [Toxicity/hERG Blockers] Probability
+DEBUG: Found key: [Toxicity/Micronucleos] Probability
+DEBUG: Found key: [Toxicity/SR-p53] Probability
+DEBUG: Looking for key: AMES Mutagenesis Probability_Probability
+DEBUG: Looking for key: SR-p53 Probability_Probability
+DEBUG: Looking for key: hERG Blockers Probability_Probability
+DEBUG: Looking for key: Micronucleos Probability_Probability
+DEBUG: Processing molecule 0
+DEBUG: Found key: [Toxicity/AMES Mutagenesis] Probability
+DEBUG: Found key: [Toxicity/hERG Blockers] Probability
+DEBUG: Found key: [Toxicity/Micronucleos] Probability
+DEBUG: Found key: [Toxicity/SR-p53] Probability
+DEBUG: Looking for key: AMES Mutagenesis Probability
+DEBUG: Looking for key: SR-p53 Probability
+DEBUG: Looking for key: hERG Blockers Probability
+DEBUG: Looking for key: Micronucleos Probability

@@ -1,0 +1,36 @@
+run_type = "staged_learning"
+device = "cuda:0"
+tb_logdir = "tb_stage2"
+json_out_config = "_stage2.json"
+
+[parameters]
+prior_file = "priors/reinvent.prior"
+agent_file = "checkpoints/stage1.chkpt"  # Load checkpoint from stage 1
+summary_csv_prefix = "stage2"
+batch_size = 100
+use_checkpoint = true
+
+[learning_strategy]
+type = "dap"
+sigma = 64  # Maybe reduce sigma to focus more on exploitation
+rate = 0.00005  # Slightly lower learning rate for fine-tuning
+
+[[stage]]
+min_steps = 9999
+max_steps = 10000
+chkpt_file = "stage2.chkpt"
+
+[stage.scoring]
+type = "geometric_mean"
+
+[[stage.scoring.component]]
+[stage.scoring.component.druglike]
+[[stage.scoring.component.druglike.endpoint]]
+name = "Druglike"
+weight = 0.8  # Shift weight slightly to druglikeness in stage 2
+
+[[stage.scoring.component]]
+[stage.scoring.component.diversity]
+[[stage.scoring.component.diversity.endpoint]]
+name = "Diversity"
+weight = 0.2

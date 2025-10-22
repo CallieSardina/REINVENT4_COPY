@@ -1,0 +1,36 @@
+run_type = "staged_learning"
+device = "cuda:0"
+tb_logdir = "tb_stage2_after_BA_only"
+json_out_config = "_stage2_after_BA_only.json"
+
+[parameters]
+prior_file = "priors/reinvent.prior"
+agent_file = "checkpoints/stage1_BA_only.chkpt"
+summary_csv_prefix = "stage2_after_BA_only"
+batch_size = 100
+use_checkpoint = false
+
+[learning_strategy]
+type = "dap"
+sigma = 128
+rate = 0.0001
+
+[[stage]]
+min_steps = 99999
+max_steps = 100000
+chkpt_file = "stage2_after_BA_only.chkpt"
+
+[stage.scoring]
+type = "geometric_mean"
+
+[[stage.scoring.component]]
+[stage.scoring.component.druglike]
+[[stage.scoring.component.druglike.endpoint]]
+name = "Druglike"
+weight = 0.50
+
+[[stage.scoring.component]]
+[stage.scoring.component.diversity]
+[[stage.scoring.component.diversity.endpoint]]
+name = "Diversity"
+weight = 0.50

@@ -1,0 +1,10 @@
+#!/bin/bash  -l
+#SBATCH --gres=gpu:h200-1g.35gb:1
+
+cd $SLURM_SUBMIT_DIR
+
+/bin/hostname
+
+conda activate pretrain-gpt2
+
+python load_gpt2_ckpt.py

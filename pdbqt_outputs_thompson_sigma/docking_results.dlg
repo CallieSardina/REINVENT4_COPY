@@ -1,0 +1,401 @@
+#################################################################
+# If you used QuickVina2-GPU 2.1 in your work, please cite:    #
+#                                                               #
+# Ding, Ji, et al. Vina-GPU 2.0: Further Accelerating AutoDock  #
+# Vina and Its Derivatives with Graphics Processing Units.      #
+# Journal of Chemical Information and Modeling (2023).          #
+#                                                               #
+# DOI https://doi.org/10.1021/acs.jcim.2c01504                  #
+#                                                               #
+# Shidi, Tang, Chen Ruiqi, Lin Mengru, Lin Qingde,              #
+# Zhu Yanxiang, Wu Jiansheng, Hu Haifeng, and Ling Ming.        #
+# Accelerating AutoDock Vina with GPUs.                         #
+# Molecules 27.9 (2022): 3041.                                  #
+#                                                               #
+# DOI https://doi.org/10.3390/molecules27093041                 #
+#                                                               #
+# And also the origin AutoDock Vina paper:                      #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, Journal of Computational Chemistry 31 (2010)  #
+# 455-461                                                       #
+#                                                               #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+#################################################################
+
+Using virtual sreening mode
+
+Output will be in the directory ./pdbqt_outputs_thompson_sigma_out
+Reading input ... done.
+Setting up the scoring function ... done.
+Using heuristic search_depth
+Analyzing the binding site ... done.
+GPU Platform: NVIDIA CUDA
+GPU Device: NVIDIA H200 MIG 1g.35gb
+Using random seed: 499702
+Perform docking|=======                              |Perform docking| =======                             |Perform docking|  =======                            |Perform docking|   =======                           |Perform docking|    =======                          |Perform docking|     =======                         |Perform docking|      =======                        |Perform docking|       =======                       |Perform docking|        =======                      |Perform docking|         =======                     |Perform docking|          =======                    |Perform docking|           =======                   |Perform docking|            =======                  |Perform docking|             =======                 |Perform docking|              =======                |Perform docking|               =======               |Perform docking|                =======              |Perform docking|================done=================|
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_16 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.5      0.000      0.000
+   2         -4.5      2.108      4.413
+   3         -4.4      3.083      5.242
+   4         -4.4      2.110      4.786
+   5         -4.3      2.113      4.776
+   6         -4.3      2.165      4.780
+   7         -4.3      2.110      5.032
+   8         -4.3      2.145      4.824
+   9         -4.0      2.192      4.978
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_16 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_45 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.2      0.000      0.000
+   2         -3.5      2.065      4.135
+   3         -3.4      1.212      4.241
+   4         -3.3      1.502      6.417
+   5         -3.1      1.141      1.235
+   6         -3.1      1.716      4.888
+   7         -3.0      1.480      6.345
+   8         -2.9      1.562      4.970
+   9         -2.8      1.533      5.120
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_45 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_57 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.2      0.000      0.000
+   2         -4.2      2.667      4.030
+   3         -3.8      1.992      2.243
+   4         -3.7      1.734      2.645
+   5         -3.7      1.867      2.561
+   6         -3.3      1.658      6.098
+   7         -3.1      1.263      5.862
+   8         -3.1      2.414      3.281
+   9         -3.0      2.394      2.898
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_57 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_11 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -2.6      0.000      0.000
+   2         -2.3      2.292      3.187
+   3         -2.2      2.679      6.104
+   4         -2.0      3.125      3.911
+   5         -1.9      3.113      6.347
+   6         -0.9      2.922      6.277
+   7         -0.9      2.939      3.527
+   8         -0.6      3.239      5.176
+   9          0.2      2.649      3.458
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_11 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_97 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -2.4      0.000      0.000
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_97 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_13 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         33.1      0.000      0.000
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_13 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_31 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -0.4      0.000      0.000
+   2          1.0      4.215      5.935
+   3          2.0      4.266      6.547
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_31 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_55 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -3.2      0.000      0.000
+   2         -2.5      2.485      5.123
+   3         -1.4      2.939      5.351
+   4         -1.4      2.988      5.407
+   5         -0.8      2.530      5.060
+   6         -0.8      1.491      1.729
+   7         -0.7      1.813      3.073
+   8         -0.2      2.454      4.702
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_55 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_37 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -1.5      0.000      0.000
+   2         -1.1      2.456      5.412
+   3         -1.0      1.991      5.866
+   4         -0.9      1.935      3.077
+   5          0.4      2.172      4.137
+   6          0.6      2.658      6.594
+   7          0.8      1.865      2.924
+   8          0.9      2.336      5.434
+   9          1.3      2.146      4.576
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_37 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_52 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -3.0      0.000      0.000
+   2         -2.8      2.992      6.585
+   3         -2.7      2.784      5.131
+   4         -2.4      2.304      4.746
+   5         -2.4      2.865      5.698
+   6         -1.8      2.232      3.739
+   7         -1.8      2.100      2.649
+   8         -1.6      2.579      5.346
+   9         -1.2      1.958      2.943
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_52 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_40 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1          4.7      0.000      0.000
+   2          5.2      2.327      5.944
+   3          6.2      2.050      5.701
+   4          7.2      2.143      5.947
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_40 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_15 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1          3.3      0.000      0.000
+   2          4.2      2.360      3.928
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_15 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_41 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -5.4      0.000      0.000
+   2         -4.6      2.060      2.860
+   3         -4.2      0.586      1.501
+   4         -4.0      2.947      4.637
+   5         -3.9      2.645      4.172
+   6         -3.9      2.968      4.445
+   7         -3.8      2.983      3.899
+   8         -3.8      2.554      2.945
+   9         -3.8      2.888      4.463
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_41 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_35 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.1      0.000      0.000
+   2         -3.7      1.983      4.766
+   3         -2.5      0.972      1.807
+   4         -2.0      1.906      4.795
+   5         -1.7      1.868      5.280
+   6         -1.7      1.622      4.979
+   7         -1.6      1.441      5.136
+   8         -1.6      1.311      5.184
+   9         -1.3      1.962      3.946
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_35 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_79 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         25.5      0.000      0.000
+   2         27.2      1.880      3.195
+   3         27.2      3.501      4.611
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_79 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_95 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         33.6      0.000      0.000
+   2         34.7      2.584      3.678
+   3         34.9      3.204      4.925
+   4         36.5      3.516      5.462
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_95 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_58 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         27.1      0.000      0.000
+   2         28.1      3.467      8.820
+   3         29.8      2.424      8.464
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_58 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_53 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -2.3      0.000      0.000
+   2         -2.0      2.296      5.095
+   3         -1.7      1.528      1.752
+   4         -1.2      1.915      4.199
+   5         -1.1      1.794      4.618
+   6         -1.0      2.475      5.293
+   7          0.2      2.043      4.042
+   8          0.5      1.931      3.912
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_53 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_6 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         19.7      0.000      0.000
+   2         21.9      4.486      6.788
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_6 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_78 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.3      0.000      0.000
+   2         -4.1      2.455      5.601
+   3         -3.5      2.614      5.816
+   4         -3.3      1.388      3.923
+   5         -3.1      2.002      3.692
+   6         -2.9      1.923      4.316
+   7         -2.7      2.471      5.881
+   8         -2.5      1.840      3.837
+   9         -2.5      2.588      5.578
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_78 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_20 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -2.9      0.000      0.000
+   2         -0.2      3.320      6.539
+   3          0.1      2.646      2.929
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_20 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_4 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         52.7      0.000      0.000
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_4 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_19 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -5.0      0.000      0.000
+   2         -4.9      2.984      4.126
+   3         -4.8      3.015      3.862
+   4         -4.8      2.725      3.599
+   5         -4.7      3.134      4.045
+   6         -4.7      1.783      2.567
+   7         -4.6      3.212      4.048
+   8         -4.6      3.238      4.704
+   9         -4.5      1.674      2.394
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_19 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_65 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -2.9      0.000      0.000
+   2         -2.8      1.307      2.901
+   3         -2.8      0.907      1.063
+   4         -2.5      1.897      3.590
+   5         -1.5      1.717      3.139
+   6         -1.3      1.499      2.911
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_65 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_34 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1          1.7      0.000      0.000
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_34 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_86 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.0      0.000      0.000
+   2         -3.8      2.854      6.788
+   3         -3.1      3.133      6.632
+   4         -3.0      3.628      6.570
+   5         -2.8      1.468      2.121
+   6         -2.6      1.559      2.058
+   7         -2.1      4.084      4.610
+   8         -2.0      3.862      6.495
+   9         -1.9      3.495      7.050
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_86 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_94 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1          4.4      0.000      0.000
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_94 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_85 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         10.8      0.000      0.000
+   2         11.8      1.395      1.799
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_85 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_68 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -1.7      0.000      0.000
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_68 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_47 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1          2.3      0.000      0.000
+   2          2.4      2.310      5.287
+   3          2.8      2.608      5.327
+   4          3.9      1.966      5.067
+   5          5.0      2.020      4.402
+   6          5.1      2.210      3.897
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_47 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_61 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         58.2      0.000      0.000
+   2         58.7      0.664      1.026
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_61 output...done.
+
+Refining ligand ./pdbqt_outputs_thompson_sigma_out/drug_63 results...done.
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -4.5      0.000      0.000
+   2         -4.4      3.796      4.706
+   3         -4.3      4.083      5.276
+   4         -4.3      3.328      4.769
+   5         -4.3      3.476      4.423
+   6         -4.3      3.284      4.511
+   7         -4.2      2.293      4.455
+   8         -4.2      3.326      4.589
+   9         -4.2      3.371      4.707
+Writing ligand ./pdbqt_outputs_thompson_sigma_out/drug_63 output...done.
+

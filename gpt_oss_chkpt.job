@@ -1,0 +1,10 @@
+#!/bin/bash  -l
+#SBATCH --gres=gpu:h200-3g.71gb:1
+
+cd $SLURM_SUBMIT_DIR
+
+/bin/hostname
+
+conda activate gpt-oss-py312
+
+python load_gpt_oss_prior.py

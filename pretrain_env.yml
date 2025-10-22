@@ -1,0 +1,20 @@
+name: pretrain-gpt2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - torchvision
+  - torchaudio
+  - numpy
+  - pandas
+  - scikit-learn
+  - tqdm
+  - rdkit
+  - pyarrow>=14
+  - datasets>=2.19
+  - transformers>=4.42
+  - accelerate
+  - huggingface_hub
+  

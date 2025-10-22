@@ -1,8 +1,8 @@
 
-Parse error on line 79 in file "./pdbqt_outputs_thompson_sigma/drug_80.pdbqt": ATOM syntax incorrect: "CG0" is not a valid AutoDock type. Note that AutoDock atom types are case-sensitive.
+Parse error on line 0 in file "./pdbqt_outputs_thompson_sigma/docking_error.dlg": No atoms in the ligand
 
-Parse error on line 2 in file "./pdbqt_outputs_thompson_sigma/docking_error.dlg": Unknown or inappropriate tag
+Parse error on line 53 in file "./pdbqt_outputs_thompson_sigma/drug_82.pdbqt": ATOM syntax incorrect: "CG0" is not a valid AutoDock type. Note that AutoDock atom types are case-sensitive.
 
-Parse error on line 32 in file "./pdbqt_outputs_thompson_sigma/drug_74.pdbqt": ATOM syntax incorrect: "CG0" is not a valid AutoDock type. Note that AutoDock atom types are case-sensitive.
+Parse error on line 32 in file "./pdbqt_outputs_thompson_sigma/drug_36.pdbqt": ATOM syntax incorrect: "CG0" is not a valid AutoDock type. Note that AutoDock atom types are case-sensitive.
 
 Parse error on line 1 in file "./pdbqt_outputs_thompson_sigma/docking_results.dlg": Unknown or inappropriate tag
